@@ -1,4 +1,5 @@
-// Cloudflare Worker entry: /api/brasia → assistant; everything else → static assets in ./public.
+// Cloudflare Worker entry: /api/brasia → assistant. Static files are served directly from ./public
+// (run_worker_first covers only /api/*); their headers come from public/_headers.
 import brasia from "../api/brasia.js";
 
 const SECURITY = {

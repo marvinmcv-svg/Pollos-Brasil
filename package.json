@@ -1,0 +1,21 @@
+{
+  "name": "pollo-brasil",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Pollo Brasil: website, BrasIA ordering assistant and backoffice",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test tests/tools.test.js",
+    "e2e": "node tests/backend.e2e.js",
+    "seed": "node scripts/seed-sql.js > supabase/seed.sql",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0",
+    "openai": "^7.74.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.173.1"
+  }
+}

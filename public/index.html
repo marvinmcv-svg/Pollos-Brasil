@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="es-BO" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Pollo Brasil · Pollo a la brasa hecho al carbón · Santa Cruz de la Sierra</title>
+  <meta name="description" content="Pollo a la brasa hecho al carbón y hamburguesas en Santa Cruz de la Sierra. 4 sucursales: Santos Dumont, El Palmar, 4to Anillo Radial 13 y Mutualista. Viernes: tu cuarto de pollo a Bs 20. Pedí por WhatsApp.">
+  <meta name="theme-color" content="#128a3c">
+  <link rel="canonical" href="/">
+  <meta property="og:type" content="restaurant">
+  <meta property="og:site_name" content="Pollo Brasil">
+  <meta property="og:title" content="Pollo Brasil · Pollo a la brasa hecho al carbón">
+  <meta property="og:description" content="4 sucursales en Santa Cruz. Viernes: tu cuarto de pollo a Bs 20. Jueves: Combo Brasil a Bs 99. Pedí por WhatsApp.">
+  <meta property="og:image" content="/assets/brand/pollo-brasil-logo-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="1200">
+  <meta property="og:locale" content="es_BO">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Pollo Brasil · Pollo a la brasa hecho al carbón">
+  <meta name="twitter:image" content="/assets/brand/pollo-brasil-logo-share.jpg">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/favicon-32.png">
+  <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,800&family=Lilita+One&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="/assets/hero/slide-viernes.webp" fetchpriority="high">
+  <link rel="stylesheet" href="/css/styles.css">
+  <script>document.documentElement.classList.remove("no-js")</script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Restaurant","name":"Pollo Brasil","servesCuisine":["Pollo a la brasa","Hamburguesas"],
+   "priceRange":"Bs 5 – Bs 120","telephone":"+59174965650","image":"/assets/brand/pollo-brasil-logo-share.jpg",
+   "address":{"@type":"PostalAddress","addressLocality":"Santa Cruz de la Sierra","addressCountry":"BO"},
+   "openingHours":"Mo-Su 11:00-24:00",
+   "sameAs":["https://www.tiktok.com/@pollo_brasil","https://www.tiktok.com/@pollo.brasil","https://wa.me/c/59174965650"]}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <img class="loader__logo" src="/assets/img/logo.png" alt="" width="120" height="120">
+      <div class="loader__word"><span class="p">POLLO</span><span class="b">Brasil</span></div>
+      <div class="loader__bar"><i></i></div>
+    </div>
+  </div>
+
+  <!-- 2. Ticker -->
+  <div class="ticker" role="region" aria-label="Promociones">
+    <div class="ticker__track" id="ticker"></div>
+  </div>
+
+  <!-- 3. Header -->
+  <header class="hdr" id="hdr">
+    <div class="hdr__row">
+      <a class="brandmark" href="#top" aria-label="Pollo Brasil, inicio">
+        <img src="/assets/img/logo.png" alt="" width="46" height="46">
+        <span class="brandmark__word"><b>Pollo</b> <span>Brasil</span></span>
+      </a>
+      <nav class="pillnav hdr__inlinenav" aria-label="Principal compacto"><ul data-nav></ul></nav>
+      <div class="hdr__right">
+        <a class="openpill" href="#sucursales"><i class="dot" data-open-dot></i><span data-open-count>4 de 4 abiertas</span></a>
+        <button class="iconbtn" type="button" data-open-chat aria-label="Ayuda: abrir BrasIA">
+          <span class="iconbtn__ring"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></svg></span>
+          <span class="iconbtn__label">Ayuda</span>
+        </button>
+        <button class="iconbtn" type="button" data-open-cart aria-label="Ver tu pedido">
+          <span class="iconbtn__ring"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 11.1A2 2 0 0 1 15.8 21H8.2a2 2 0 0 1-2-1.9Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></span>
+          <span class="iconbtn__label">Pedido</span>
+          <span class="badge-count" data-cart-count>0</span>
+        </button>
+      </div>
+    </div>
+    <div class="hdr__mob">
+      <button class="iconbtn burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobnav" id="burger">
+        <span class="iconbtn__ring"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg></span>
+        <span class="iconbtn__label">Menú</span>
+      </button>
+      <a class="startpill" href="#pedir" data-start>Empezar pedido</a>
+      <div class="grp">
+        <button class="iconbtn help-ic" type="button" data-open-chat aria-label="Ayuda: abrir BrasIA">
+          <span class="iconbtn__ring"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/></svg></span>
+          <span class="iconbtn__label">Ayuda</span>
+        </button>
+        <button class="iconbtn" type="button" data-open-cart aria-label="Ver tu pedido">
+          <span class="iconbtn__ring"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 11.1A2 2 0 0 1 15.8 21H8.2a2 2 0 0 1-2-1.9Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></span>
+          <span class="iconbtn__label">Pedido</span>
+          <span class="badge-count" data-cart-count>0</span>
+        </button>
+      </div>
+    </div>
+    <nav class="pillnav" aria-label="Principal"><ul data-nav></ul></nav>
+  </header>
+
+  <nav class="mobnav" id="mobnav" aria-label="Menú móvil" aria-hidden="true">
+    <button class="mobnav__close" type="button" aria-label="Cerrar menú" data-close-mobnav><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <div data-mobnav-links style="display:contents"></div>
+  </nav>
+
+  <main id="main">
+    <!-- 4. Hero -->
+    <section class="hero" id="top" aria-roledescription="carousel" aria-label="Promociones destacadas">
+      <h1 class="sr-only">Pollo Brasil · pollo a la brasa hecho al carbón y hamburguesas en Santa Cruz de la Sierra</h1>
+      <canvas class="hero__embers" id="embers" aria-hidden="true"></canvas>
+      <div class="slides">
+        <!-- Banner 1: Friday promo (poster bg sampled #faf3ee). Price = data.js weekly[viernes] = 20 -->
+        <article class="slide slide--cream is-active" data-tone="light" role="group" aria-roledescription="slide" aria-label="1 de 5: Viernes, tu cuarto de pollo a Bs 20">
+          <div class="slide__bg"></div>
+          <div class="wrap slide__grid">
+            <div class="slide__copy">
+              <p class="kicker">Todos los viernes</p>
+              <h2 class="slide__title">Tu cuarto<em>de pollo</em></h2>
+              <div class="lockup"><div class="lockup__price"><small>Bs</small>20</div><p class="lockup__desc">Cuarto a la brasa con papa, plátano, fideo y arroz. En todas nuestras sucursales.</p></div>
+              <div class="ctas"><button class="btn btn--lg" data-add="viernes-cuarto">Agregar al pedido</button><a class="btn btn--outline btn--lg" href="#promos">Ver promos</a></div>
+            </div>
+            <div class="slide__media">
+              <img class="masked" src="/assets/hero/slide-viernes.webp" alt="Cuarto de pollo a la brasa con fideo, arroz, plátano y papas" width="1000" height="635" fetchpriority="high">
+              <div class="sticker" aria-hidden="true">
+                <svg viewBox="0 0 200 200"><defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><circle cx="100" cy="100" r="98" fill="#ffd21f"/><text font-family="DM Sans" font-weight="800" font-size="15" letter-spacing="2.2" fill="#0a5525"><textPath href="#circ" textLength="486" lengthAdjust="spacing">HECHO AL CARBÓN · POLLO BRASIL · </textPath></text></svg>
+                <span class="sticker__mid">4<small>SUCURSALES</small></span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Banner 2: Thursday Combo Brasil (green). Price = data.js combos[combo-jueves] = 99 -->
+        <article class="slide slide--green" data-tone="dark" role="group" aria-roledescription="slide" aria-label="2 de 5: Combo Brasil de los jueves, Bs 99">
+          <div class="slide__bg grain"></div>
+          <div class="wrap slide__grid">
+            <div class="slide__copy">
+              <p class="kicker">Solo los jueves</p>
+              <h2 class="slide__title">Combo<em>Brasil</em></h2>
+              <div class="lockup"><div class="lockup__price"><small>Bs</small>99</div><p class="lockup__desc">4 cuartos (2 pechos y 2 piernas) + 1 soda de 2 litros. Para toda la mesa.</p></div>
+              <div class="ctas"><button class="btn btn--accent btn--lg" data-add="combo-jueves">Agregar al pedido</button><a class="btn btn--ghost btn--lg" href="#combos">Ver combos</a></div>
+            </div>
+            <div class="slide__media"><div class="framed"><img src="/assets/img/combo-jueves.webp" alt="Cuatro platos de cuarto de pollo con papas, fideo y arroz" width="720" height="540" loading="lazy"></div></div>
+          </div>
+        </article>
+
+        <!-- Banner 3: charcoal reel (wine) · Pollo entero Bs 120 -->
+        <article class="slide slide--brasa" data-tone="dark" role="group" aria-roledescription="slide" aria-label="3 de 5: Pollo entero hecho al carbón, Bs 120" style="--poster:url('/assets/hero/brasa-hd.webp')">
+          <div class="slide__bg"></div>
+          <div class="wrap slide__grid">
+            <div class="slide__copy">
+              <p class="kicker">Hecho al carbón</p>
+              <h2 class="slide__title">Pollo<em>entero</em></h2>
+              <div class="lockup"><div class="lockup__price"><small>Bs</small>120</div><p class="lockup__desc">Con 2 platos de arroz, 2 de fideo y 2 de papa + plátano. Dorado y jugoso.</p></div>
+              <div class="ctas"><button class="btn btn--accent btn--lg" data-add="entero">Agregar al pedido</button><a class="btn btn--ghost btn--lg" href="#menu">Ver el menú</a></div>
+            </div>
+            <div class="slide__media">
+              <div class="reelcard"><video data-slide-video muted playsinline loop preload="none" poster="/assets/hero/brasa-hd.webp" width="576" height="1024"><source src="/assets/hero/brasa-hd.mp4" type="video/mp4"></video></div>
+              <div class="blob">¡Directo de la brasa!<small>al carbón, como siempre</small></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Banner 4: Brazuka burger (slate) -->
+        <article class="slide slide--slate" data-tone="dark" role="group" aria-roledescription="slide" aria-label="4 de 5: Hamburguesa Brazuka, Bs 49" style="--poster:url('/assets/img/hamb-brazuka.webp')">
+          <div class="slide__bg"></div>
+          <div class="wrap slide__grid">
+            <div class="slide__copy">
+              <p class="kicker">También hamburguesas</p>
+              <h2 class="slide__title">La<em>Brazuka</em></h2>
+              <div class="lockup"><div class="lockup__price"><small>Bs</small>49</div><p class="lockup__desc">Doble carne, doble queso, tocino, salsa especial y papas.</p></div>
+              <div class="ctas"><button class="btn btn--accent btn--lg" data-add="hamb-brazuka">Agregar al pedido</button><a class="btn btn--ghost btn--lg" href="#menu" data-tab-jump="hamburguesas">Ver hamburguesas</a></div>
+            </div>
+            <div class="slide__media"><div class="framed"><img src="/assets/img/hamb-brazuka.webp" alt="Hamburguesa Brazuka con papas" width="900" height="675" loading="lazy"></div></div>
+          </div>
+        </article>
+
+        <!-- Banner 5: Cajita Feliz (yellow) -->
+        <article class="slide slide--yellow" data-tone="light" role="group" aria-roledescription="slide" aria-label="5 de 5: Cajita Feliz, Bs 49">
+          <div class="slide__bg"></div>
+          <div class="wrap slide__grid">
+            <div class="slide__copy">
+              <p class="kicker" style="background:var(--red);color:var(--cream)">Para los peques</p>
+              <h2 class="slide__title">Cajita<em>Feliz</em></h2>
+              <div class="lockup"><div class="lockup__price"><small>Bs</small>49</div><p class="lockup__desc">Hamburguesa, papas, soda peque y 1 juguete, todo en una caja.</p></div>
+              <div class="ctas"><button class="btn btn--lg" data-add="cajita-feliz">Agregar al pedido</button><a class="btn btn--outline btn--lg" href="#sucursales">Sucursales con juegos</a></div>
+            </div>
+            <div class="slide__media">
+              <div class="reelcard" style="transform:rotate(-4deg)"><video data-slide-video muted playsinline loop preload="none" poster="/assets/video/cajita-feliz.webp" width="540" height="960"><source src="/assets/video/cajita-feliz.mp4" type="video/mp4"></video></div>
+              <div class="blob" style="background:var(--red);color:var(--cream)">¡Con juguete sorpresa!</div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="qrcard" id="qrcard">
+        <button type="button" aria-label="Ocultar código QR" data-close-qr>✕</button>
+        <img src="/assets/brand/qr-whatsapp.svg" alt="Código QR para pedir por WhatsApp" width="112" height="112">
+        ¡Pedí por WhatsApp!
+      </div>
+
+      <div class="hero__ctrl">
+        <div class="wrap">
+          <div class="dots" role="tablist" aria-label="Elegir promoción" id="dots"></div>
+          <p class="terms" data-terms>Promos del día según el día de la semana · en local o por WhatsApp</p>
+        </div>
+      </div>
+      <div class="waves" style="position:absolute;left:0;right:0;bottom:0"></div>
+    </section>
+
+    <!-- 5. Order box -->
+    <div class="orderbox-anchor">
+      <form class="orderbox" id="orderbox" aria-labelledby="ob-title">
+        <h2 id="ob-title">¿Dónde querés tu pedido?</h2>
+        <div class="seg" data-v="delivery" role="group" aria-label="Tipo de pedido">
+          <span class="seg__thumb" aria-hidden="true"></span>
+          <button type="button" data-svc="delivery" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="17" r="3"/><circle cx="18" cy="17" r="3"/><path d="M9 17h6l-2-7h3l2 4M6 14l2-5h3"/></svg>Delivery</button>
+          <button type="button" data-svc="pickup" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.5-5h15L21 9M4 9v11h16V9M3 9h18M9 20v-6h6v6"/></svg>Recoger</button>
+        </div>
+        <div class="orderbox__row">
+          <label class="sr-only" for="ob-branch">Sucursal</label>
+          <select class="select" id="ob-branch" data-branch-select></select>
+          <button class="btn btn--dark" type="submit">Empezar →</button>
+        </div>
+        <p class="status-line" data-status-line><i class="dot"></i><span></span></p>
+      </form>
+    </div>
+
+    <!-- 6. Offers row -->
+    <section class="offers" id="promos" aria-labelledby="offers-title">
+      <h2 id="offers-title">Descubrí nuestras promos</h2>
+      <div class="rail-wrap">
+        <button class="rail-arrow rail-arrow--prev" type="button" aria-label="Anterior" data-rail-prev="offers-rail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg></button>
+        <div class="rail" id="offers-rail"></div>
+        <button class="rail-arrow rail-arrow--next" type="button" aria-label="Siguiente" data-rail-next="offers-rail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></button>
+      </div>
+      <a class="seeall" href="https://www.tiktok.com/@pollo_brasil" target="_blank" rel="noopener">Ver todas las promos en TikTok ↗</a>
+    </section>
+
+    <!-- Manifesto: scroll-scrubbed (GSAP) -->
+    <section class="manifesto" id="carbon" aria-label="Hecho al carbón">
+      <div class="manifesto__pin">
+        <div class="manifesto__video" aria-hidden="true">
+          <video muted playsinline loop preload="none" poster="/assets/hero/brasa-hd.webp" data-autoplay-visible><source src="/assets/hero/brasa-hd.mp4" type="video/mp4"></video>
+        </div>
+        <div>
+          <p class="manifesto__text" data-split>Sin apuro, <span class="hot">al carbón</span>, dorado por fuera y <span class="fire">jugoso</span> por dentro.</p>
+          <p class="manifesto__sub">Así lo hacemos en las cuatro sucursales. El sabor es el mismo en todas.</p>
+        </div>
+      </div>
+      <div class="bigmarquee" aria-hidden="true"><div class="bigmarquee__track" id="bigmarquee"></div></div>
+    </section>
+
+    <!-- 7. Weekly -->
+    <section class="weekly sec" aria-labelledby="weekly-title">
+      <div class="wrap">
+        <div class="sec-head sec-head--center reveal">
+          <p class="eyebrow" style="color:var(--red)">Promos de la semana</p>
+          <h2 class="display" id="weekly-title">Cada semana, <span class="hl">dos días</span> para darte el gusto</h2>
+        </div>
+        <div class="weekly__grid" id="weekly"></div>
+        <p class="weekly__note reveal">Promos válidas solo en su día, en local y por WhatsApp.</p>
+      </div>
+    </section>
+
+    <!-- 9. Menu -->
+    <section class="menu sec" id="menu" aria-labelledby="menu-title">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="eyebrow" style="color:var(--red)">El menú</p>
+          <h2 class="display" id="menu-title">Pollo, papas y <span class="hl hl--ul">salsas sin mezquinar</span></h2>
+          <p class="sub">Cada plato de pollo viene con papa, plátano, fideo y arroz. Y en la mesa: mayonesa, kétchup, mostaza y ají.</p>
+        </div>
+        <div class="tabs" role="tablist" aria-label="Categorías del menú" id="menu-tabs"></div>
+        <div id="menu-panels"></div>
+        <button class="btn btn--outline mmore" type="button" id="menu-more">Ver todo ↓</button>
+        <div class="addons" id="addons"></div>
+        <p class="price-note">Precios en bolivianos. Algunos precios son los de nuestra carta de PedidosYa y pueden variar en local: tu sucursal te confirma el total por WhatsApp.</p>
+      </div>
+    </section>
+
+    <!-- 10. Combos + featured -->
+    <section class="combos sec grain" id="combos" aria-labelledby="combos-title">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="eyebrow" style="color:var(--mustard)">Combos y favoritos</p>
+          <h2 class="display" id="combos-title">Para la <span class="hl">mesa entera</span></h2>
+        </div>
+        <div class="combos__grid" id="combos-grid"></div>
+        <div class="featured" id="featured"></div>
+        <p class="fine">El Combo Brasil se pide solo los jueves. Precios en bolivianos.</p>
+      </div>
+    </section>
+
+    <!-- 11. Reels -->
+    <section class="reels sec" aria-labelledby="reels-title">
+      <div class="wrap reels__head">
+        <div class="sec-head reveal" style="margin-bottom:34px">
+          <p class="eyebrow" style="color:var(--mustard)">En TikTok</p>
+          <h2 class="display" id="reels-title">Mirá cómo <span class="hl" style="color:var(--mustard)">sale de la brasa</span></h2>
+        </div>
+        <div class="reels__nav">
+          <button class="roundbtn" type="button" aria-label="Videos anteriores" data-rail-prev="reels-rail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg></button>
+          <button class="roundbtn" type="button" aria-label="Más videos" data-rail-next="reels-rail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></button>
+        </div>
+      </div>
+      <div class="rail" id="reels-rail"></div>
+    </section>
+
+    <!-- 12. Funnel -->
+    <section class="funnel sec" id="pedir" aria-labelledby="funnel-title">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="eyebrow" style="color:var(--mustard)">Pedí por WhatsApp</p>
+          <h2 class="display" id="funnel-title">Tu pedido en <span class="hl">4 pasos</span></h2>
+          <p class="sub">Lo armás acá, lo registramos y se abre WhatsApp con tu sucursal y el mensaje listo. Después lo seguís en vivo.</p>
+        </div>
+        <div class="funnel__grid">
+          <form id="funnel" novalidate aria-live="polite">
+            <ol class="steps" id="steps">
+              <li class="is-on"><span>1</span>Qué necesitás</li><li><span>2</span>Detalles</li><li><span>3</span>Tus datos</li><li><span>4</span>Revisar y enviar</li>
+            </ol>
+            <div class="fstep is-on" data-step="1"></div>
+            <div class="fstep" data-step="2"></div>
+            <div class="fstep" data-step="3"></div>
+            <div class="fstep" data-step="4"></div>
+          </form>
+          <div class="phone" aria-hidden="true">
+            <div class="phone__screen">
+              <div class="phone__bar"><img src="/assets/img/logo.png" alt="" width="36" height="36"><div><b data-phone-name>Pollo Brasil</b><small>en línea</small></div></div>
+              <div class="phone__chat">
+                <div class="bubble-in">¡Hola! 🍗 Somos Pollo Brasil. ¿Qué te preparamos hoy?</div>
+                <div class="bubble-out" id="phone-out">Hola Pollo Brasil, quiero hacer un pedido 🍗</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 13. Branches -->
+    <section class="branches sec" id="sucursales" aria-labelledby="branches-title">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="eyebrow" style="color:var(--red)">Sucursales</p>
+          <h2 class="display" id="branches-title">No estamos en Brasil, <span class="hl">estamos en todo Santa Cruz</span></h2>
+          <p class="nowpill" data-now-pill><i class="dot"></i><span></span></p>
+        </div>
+        <div class="bgrid" id="branches"></div>
+        <div class="deliveryband reveal">
+          <div><b>¿Preferís delivery?</b><p style="margin:4px 0 0">Pedí por WhatsApp a tu sucursal, o encontranos en PedidosYa (Mutualista y Santos Dumont).</p></div>
+          <a class="btn btn--dark" href="https://www.pedidosya.com.bo/restaurantes/santa-cruz-de-la-sierra/pollos-brasil--mutualista-57d6a6fb-40fa-4534-9ecd-ac2511acca46-menu" target="_blank" rel="noopener">Abrir PedidosYa ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 15. Story -->
+    <section class="story sec grain" id="historia" aria-labelledby="story-title">
+      <div class="wrap story__grid">
+        <div class="story__video reveal"><video muted playsinline loop preload="none" poster="/assets/video/historia.webp" data-autoplay-visible width="540" height="960"><source src="/assets/video/historia.mp4" type="video/mp4"></video></div>
+        <div id="story"></div>
+      </div>
+    </section>
+
+    <!-- 16. Feed -->
+    <section class="feed sec" aria-labelledby="feed-title">
+      <div class="wrap">
+        <div class="feed__head">
+          <div class="sec-head reveal" style="margin-bottom:34px">
+            <p class="eyebrow" style="color:var(--red)">Seguinos</p>
+            <h2 class="display" id="feed-title">Promos nuevas <span class="hl">cada semana</span></h2>
+          </div>
+          <a class="btn btn--lg" href="https://www.tiktok.com/@pollo_brasil" target="_blank" rel="noopener" style="margin-bottom:34px">Seguinos en TikTok ↗</a>
+        </div>
+        <div class="feed__grid" id="feed"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 18. Footer -->
+  <footer class="ftr" id="footer">
+    <div class="waves waves--dark is-moving"></div>
+    <div class="ftr__top wrap">
+      <p class="ftr__sign">¡Nos vemos en Pollo Brasil!</p>
+      <button class="btn" type="button" data-open-chat>Ayuda ›</button>
+      <div class="ftr__groups" id="ftr-groups"></div>
+      <p class="ftr__meta">Todos los días de 11:00 a 00:00 · Santa Cruz de la Sierra, Bolivia · © <span data-year></span> Pollo Brasil</p>
+    </div>
+    <div class="ftr__bar">
+      <a href="tel:+59174965650" style="text-decoration:none">Bolivia · Pedidos <b>+591 74965650</b></a>
+      <a class="brandmark" href="#top"><img src="/assets/img/logo.png" alt="" width="46" height="46" loading="lazy"><span class="brandmark__word"><b>Pollo</b> <span>Brasil</span></span></a>
+      <div>
+        <a class="soc" href="https://www.tiktok.com/@pollo_brasil" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 3c.4 2.2 1.9 3.8 4.1 4v3.1a7.4 7.4 0 0 1-4-1.2v6.3A6 6 0 1 1 10.6 9v3.2a2.9 2.9 0 1 0 2.9 2.9V3h3.1Z"/></svg></a>
+        <a class="soc" href="https://wa.me/59174965650" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.6 14.1c-.2.7-1.4 1.3-2 1.3-.5.1-1.2.1-1.9-.1a17 17 0 0 1-1.7-.6 13.2 13.2 0 0 1-5.1-4.5c-.4-.5-1-1.6-1-2.8s.6-1.9.9-2.1c.2-.3.5-.4.7-.4h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.4Z"/></svg></a>
+        <a class="soc" href="tel:+59174965650" aria-label="Llamar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart drawer -->
+  <div class="scrim" id="scrim"></div>
+  <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" aria-hidden="true">
+    <div class="drawer__head"><h2 id="drawer-title">Tu pedido</h2><button class="xbtn" type="button" aria-label="Cerrar pedido" data-close-cart><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+    <div class="drawer__body" id="cart-lines" data-lenis-prevent></div>
+    <div class="drawer__foot"><div class="drawer__tot"><span>Total</span><span id="cart-total">Bs 0</span></div><button class="btn btn--lg btn--block" type="button" id="cart-continue">Continuar pedido →</button></div>
+  </aside>
+
+  <!-- Assistant -->
+  <button class="aifab" type="button" id="aifab" data-open-chat aria-label="Abrir BrasIA, asistente de pedidos">
+    <img src="/assets/img/logo.png" alt="" width="46" height="46">
+    <span style="text-align:left"><b>BrasIA</b><small><i class="dot"></i>¿Te ayudo a pedir?</small></span>
+  </button>
+  <section class="chat" id="chat" role="dialog" aria-modal="false" aria-labelledby="chat-title" aria-hidden="true">
+    <div class="chat__head">
+      <img src="/assets/img/logo.png" alt="" width="44" height="44">
+      <div><b id="chat-title">BrasIA ✨</b><small><i class="dot"></i>Asistente de pedidos</small></div>
+      <button class="xbtn" type="button" aria-label="Cerrar BrasIA" data-close-chat><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="chat__log" id="chat-log" aria-live="polite" data-lenis-prevent></div>
+    <div class="chat__voice">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4"/></svg>
+      <span class="vstatus" id="vstatus">Tocá el micrófono y hablá</span>
+      <label class="switch"><input type="checkbox" id="handsfree"> Manos libres</label>
+    </div>
+    <form class="chat__form" id="chat-form">
+      <label class="sr-only" for="chat-input">Escribile a BrasIA</label>
+      <input id="chat-input" autocomplete="off" placeholder="Escribí tu pedido…" maxlength="500">
+      <button class="mic" type="button" id="mic" aria-label="Hablar con BrasIA" data-state="idle" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button>
+      <button class="send" type="submit" aria-label="Enviar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </form>
+    <p class="chat__disc">BrasIA es una IA y puede equivocarse. Confirmá tu pedido por WhatsApp.</p>
+  </section>
+
+  <!-- Mobile action bar -->
+  <div class="mbar hide" id="mbar">
+    <button class="mbar__ai" type="button" data-open-chat aria-label="Abrir BrasIA"><img src="/assets/img/logo.png" alt="" width="48" height="48"></button>
+    <button class="mbar__cart" type="button" data-open-cart aria-label="Ver tu pedido"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 11.1A2 2 0 0 1 15.8 21H8.2a2 2 0 0 1-2-1.9Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span id="mbar-cart">0</span></button>
+    <a class="btn btn--accent" href="#pedir" data-start>Pedir por WhatsApp →</a>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg><span></span></div>
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+
+  <script src="/js/data.js"></script>
+  <script src="/js/config.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js" defer></script>
+  <script src="/js/app.js" defer></script>
+  <script src="/js/motion.js" defer></script>
+  <script type="module" src="/js/embers.js"></script>
+</body>
+</html>

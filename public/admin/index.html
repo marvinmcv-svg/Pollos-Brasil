@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es-BO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Pollo Brasil · Backoffice</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#06190d">
+  <link rel="icon" href="/assets/brand/favicon-32.png" sizes="32x32">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,800&family=Lilita+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body>
+  <section class="login" id="login" hidden>
+    <form class="login__card" id="login-form">
+      <img src="/assets/img/logo.png" alt="" width="84" height="84">
+      <h1>Backoffice</h1>
+      <p class="muted">Pollo Brasil · solo personal</p>
+      <label>Email<input class="input" type="email" name="email" autocomplete="username" required></label>
+      <label>Contraseña<input class="input" type="password" name="password" autocomplete="current-password" required minlength="8"></label>
+      <button class="btn btn--block" type="submit">Entrar</button>
+      <p class="err" id="login-err" role="alert"></p>
+    </form>
+  </section>
+  <div class="app" id="app" hidden>
+    <aside class="side">
+      <a class="side__brand" href="#/"><img src="/assets/img/logo.png" alt="" width="36" height="36"><span>Pollo <b>Brasil</b></span></a>
+      <nav class="nav" id="nav"></nav>
+      <div class="side__me" id="me"></div>
+    </aside>
+    <main class="main" id="main"></main>
+  </div>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+  <script src="/js/data.js"></script>
+  <script src="/js/config.js"></script>
+  <script type="module" src="/admin/app.js"></script>
+</body>
+</html>
